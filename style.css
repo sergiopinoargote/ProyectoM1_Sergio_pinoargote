@@ -97,7 +97,7 @@ button:hover {
   font-weight: 600;
 }
 
-/* Boton de opcion sin elejir: blanco con borde fino */
+/* Boton de opcion sin elegir: blanco con borde fino */
 .opcion {
   color: var(--color-texto);
   background: #fff;
@@ -106,7 +106,7 @@ button:hover {
 }
 .opcion:hover { border-color: var(--color-acento); }
 
-/* Boton de elejido: con el degradado (adios al negro) */
+/* Boton elegido: con el degradado (adios al negro) */
 .opcion.activo {
   color: #fff;
   background: var(--degradado);
@@ -114,7 +114,7 @@ button:hover {
   box-shadow: 0 6px 14px rgba(219, 39, 119, 0.3);
 }
 
-/* Titulo de la paleta: pequeòo y gris, para que la protagonista sea la paleta */
+/* Titulo de la paleta: pequeño y gris, para que la protagonista sea la paleta */
 main h2 {
   margin: 0 0 0.75rem;
   font-size: 1rem;
@@ -170,7 +170,7 @@ main h2 {
   transition: flex-grow 0.3s;
 }
 
-/* al pasar el raron, la franja crece el doble que las demas */
+/* al pasar el ratón, la franja crece el doble que las demas */
 #paleta li:hover {
   flex-grow: 2;
 }

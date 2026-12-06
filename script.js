@@ -43,7 +43,7 @@ let temporizadorToast;
 // Aquí guardo los colores de la paleta actual, para recordarlos entre clics
 let colores = [];
 
-// Guardado el boton de guardar y la lista donde se ven las paletas guardadas
+// Guardo el boton de guardar y la lista donde se ven las paletas guardadas
 const botonGuardar = document.getElementById("boton-guardar");
 const listaGuardadas = document.getElementById("lista-guardadas");
 
@@ -51,11 +51,11 @@ const listaGuardadas = document.getElementById("lista-guardadas");
 let guardadas = [];
 
 // Miro si el cajon del navegador ya habia paletas de otra visita
-const textoguardado = localStorage.getItem("colorfly-paletas");
+const textoGuardado = localStorage.getItem("colorfly-paletas");
 
 // Si habia algo, convierto ese texto otra vez en array
-if (textoguardado) {
-  guardadas = JSON.parse(textoguardado);
+if (textoGuardado) {
+  guardadas = JSON.parse(textoGuardado);
 }
 
 // Cuando se envíe el formulario, ejecuto esta función
