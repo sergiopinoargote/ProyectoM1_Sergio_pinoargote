@@ -161,12 +161,14 @@ Desde entonces, cada `git push` a `main` actualiza la página sola en un par de 
 
 ## Uso de IA
 
-Claude fue mi tutor en este proyecto. Le pedía que me explicara cada paso con palabras
-simples en lugar de darme el código listo, y la mayor parte la escribí yo, con comentarios
-a mi manera. No todo, eso sí: en algunos momentos le pedí que hiciera los cambios directamente.
-Corrigió algunos errores, reubicó código que yo había escrito en otro lugar, redactó partes
-de este README e hizo las capturas de la app. Después le pedía que me explicara qué
-había cambiado.
+La mayor parte del código fue escrito por mí, con mis comentarios. También fui decidiendo
+cómo quería la app: botones en vez de menús, más color, un fundido en lugar del giro y una ✕
+para borrar las paletas guardadas.
+
+Tuve ayuda de Claude: le pedí que me explicara cada paso con palabras simples. En algunos
+momentos corrigió el código porque mostraba errores, reubicó código que yo había escrito en
+otro lugar, redactó partes de este README e hizo las capturas de la app. Después le pedía que
+me explicara qué había cambiado.
 
 Los prompts y lo que salió de cada uno están en [docs/prompts.md](docs/prompts.md).
 
